@@ -1,0 +1,31 @@
+
+
+.image{
+   display: inline-block;
+   margin-left: 20rex;
+   width: 80%;
+   height: 80%;
+}
+
+.Skill{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+  
+
+}
+
+parent{
+    
+    display: grid;
+    grid-template-columns: 12fr 10fr;
+    width: 50%;
+    margin: 10px 10px 50px;
+    text-align: center;
+    row-gap: 10rem;
+    height: 50px;
+}
+
+.cat text{
+   color: beige;
+}
